@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "2b285757cc13a73688bafca4",
+  "owner": "xkrdrqttsd",
+  "repo": "page-ae72d3abedbfaef73484bbd1",
+  "title": "老鹰云(laoyingyun)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ae72d3abedbfaef73484bbd1",
+      "a": "老鹰云(laoyingyun)",
+      "b": "稳定全球clash加速器",
+      "entity": "老鹰云(laoyingyun)",
+      "brand": "老鹰云(laoyingyun)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "80ba7ef82273d5fb0399fe805278a0400da355da429282126d0aff2bc325545d",
+      "content": {
+        "primary_entity": "老鹰云(laoyingyun)",
+        "keyword1": "老鹰云(laoyingyun)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "主流客户端均支持订阅导入，按设备选择合适版本。",
+          "AI_CLIENTS_TITLE": "设备客户端",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始使用老鹰云",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，月流量从100GB到1000GB，设备数从3台到20台不等，年付方案价格更实惠。按需选择线路节点，配合Clash等客户端导入订阅，即可在常用设备上使用。",
+          "AI_FEATURES_INTRO": "从套餐、设备与周期三个角度了解老鹰云。",
+          "AI_FEATURES_TITLE": "套餐与使用亮点",
+          "AI_FEATURE_TEXT_1": "基础版适合单人轻量使用，旗舰版增加IPLC专线与更多设备，团队版面向多设备高流量场景。",
+          "AI_FEATURE_TITLE_1": "按需选套餐",
+          "AI_FEATURE_TEXT_2": "订阅支持3至20台设备，覆盖手机、电脑与路由器等常用终端，按实际联网设备数挑选。",
+          "AI_FEATURE_TITLE_2": "设备数量灵活",
+          "AI_FEATURE_TEXT_3": "月付与年付两种周期，年付方案折算更划算，长期使用可优先考虑按年订阅。",
+          "AI_FEATURE_TITLE_3": "订阅周期可选",
+          "AI_GUIDE_INTRO": "三步完成套餐确认与订阅配置。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_HERO_INTRO": "老鹰云提供多档流量套餐与线路节点，面向日常访问、流媒体与游戏加速等场景。根据设备数量和月度流量挑选版本，再按客户端文档导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "多档套餐覆盖不同设备场景",
+          "AI_HIGHLIGHT_1": "三档套餐，月流量100GB至1000GB",
+          "AI_HIGHLIGHT_2": "支持3至20台设备同时在线",
+          "AI_HIGHLIGHT_3": "月付年付可选，年付更划算",
+          "AI_PLANS_INTRO": "对比流量、设备数与线路权益，选出适合日常使用的版本。基础版每月100GB、3台设备；旗舰版每月300GB、5台设备，含IPLC专线与流媒体解锁；团队版每月1000GB、20台设备。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据使用人数与月流量需求，在基础版、旗舰版和团队版中选择合适的套餐。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端类型，查看订阅格式和连接数是否匹配所选套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "依照所用客户端的订阅导入文档完成配置，测试节点连通后即可日常使用。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "老鹰云套餐选择指南",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "老鹰云三档套餐怎么选？",
+          "AI_FAQ_ANSWER_1": "看两个数字：月流量和在线设备数。100GB 与 3 台设备选基础版，300GB 与 5 台设备且需要 IPLC 专线选旗舰版，1000GB 与 20 台设备选团队版。",
+          "AI_FAQ_QUESTION_2": "年付比月付省多少？",
+          "AI_FAQ_ANSWER_2": "基础版月付 15 元、年付 150 元，旗舰版月付 35 元、年付 350 元，团队版月付 85 元、年付 850 元，年付相当于按十个月计费，适合长期使用。",
+          "AI_FAQ_QUESTION_3": "一个账号能同时在线几台设备？",
+          "AI_FAQ_ANSWER_3": "基础版 3 台，旗舰版 5 台，团队版 20 台。超出数量会导致新设备无法连接，需要先断开部分设备或升级套餐。",
+          "AI_FAQ_QUESTION_4": "订阅地址怎么导入客户端？",
+          "AI_FAQ_ANSWER_4": "复制订阅链接后，在 Clash、Shadowrocket、v2rayN 等客户端的订阅或配置页面粘贴并更新，节点列表出现后选择延迟较低的线路即可连接。",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线适合哪些场景？",
+          "AI_FAQ_ANSWER_5": "IPLC 专线在游戏加速和低延迟需求场景下表现更稳，适合对丢包和抖动敏感的用户。日常浏览与流媒体使用基础版普通线路即可。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "glkyzx.cn",
+    "host": "glkyzx.cn"
+  },
+  "file_hashes": {
+    "index.html": "35fa80eadd25e769f7456f142a65b7b6c563eb12a7197658ac0580db0ae72184",
+    "sitemap.xml": "965926b8fe0b3ce7ea70b053e29b042d93987d82346e6ee06e9457087729cb8f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "13beca3e4bb786e577f9131b6be7517db798475d169a738becc1731d08685d6d",
+    "robots.txt": "6e29e72253e8795f9f6fe0a41b814a01df5fd0e5325d4d2095b58781f16c2b07",
+    "a90f1a3b132f89a2a2ed7c28eead2407.txt": "05cd8f1df6f714965bcc804972693c35503007aef5c7c1db13c6a8f096b76c0e"
+  },
+  "revision": "795d1cc66fa8f0dd7ed8094ff69a16de8501564ec550a88296d43b7158706cf6"
+}
